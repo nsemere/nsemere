@@ -4,7 +4,6 @@ Econ (Mathematical Economics) major with a CS minor at Towson University.
 I really like fintech, a majority of this page's content will show that.
 
 **Passion Projects**
-- **Kalshi Bitcoin event-contract research**: Python + SQLite pipeline on 31,965 settled contracts, a closed-form pricing model, and 19 backtested strategies checked against a pre-registered holdout
 - **U.S. Macroeconomic Dashboard**: 60 years of FRED data in a SQLite schema, visualized in Tableau with recession shading and a yield-curve inversion signal
 - **Visa vs. Mastercard equity research**: DCF and forward P/E models in Python, stress-tested with a 20,000-run Monte Carlo (TU Investment Group)
 
