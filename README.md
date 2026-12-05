@@ -1,15 +1,14 @@
-### Hello world, My name's Natnael Semere and this is my GitHub
+### Hello world, My name's Natnael Semere
 
-Econ (Mathematical Economics) major with a CS minor at Towson University.
-I really like fintech, a majority of this page's content will show that.
+Econ (Mathematical Economics) major, CS minor at Towson University.
+Interested in finance and data.
 
-**Passion Projects**
-- **U.S. Macroeconomic Dashboard**: 60 years of FRED data in a SQLite schema, visualized in Tableau with recession shading and a yield-curve inversion signal
-- **Visa vs. Mastercard equity research**: DCF and forward P/E models in Python, stress-tested with a 20,000-run Monte Carlo (TU Investment Group)
 
-**Academic Projects**
-- **Stock Risk & Return Analyzer** (C++, COSC 175, in progress): reads daily price data from CSV files to measure a stock's returns, volatility, and beta against the S&P 500, with confidence intervals, a t-test on mean returns, and a CAPM cost of equity
+**Projects**
+- Kalshi Bitcoin research: Python + SQLite analysis of settled prediction-market contracts
+- Macro dashboard: FRED data visualized in Tableau, dashboard publicly available here: [dashboard](https://public.tableau.com:9443/views/USMacroeconomicIndicators1962-Present/Final-USMacEconDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- CAPM stock analyzer (C++, in progress)
 
-**Tools:** Python (pandas, NumPy, SciPy) · SQL/SQLite · C++ · Tableau · Excel · Bloomberg Terminal
 
-**Find me:** [LinkedIn](https://linkedin.com/in/natnaelsemere)
+Add me on LinkedIn too:
+[LinkedIn](https://linkedin.com/in/natnaelsemere)
